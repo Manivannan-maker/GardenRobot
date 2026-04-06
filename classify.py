@@ -9,7 +9,7 @@ from gpiod.line import Direction, Value
 
 
 
-LINE = 18  # BCM pin 17 on Raspberry Pi 5
+LINE = 18  # BCM pin 18 on Raspberry Pi 5
 CHIP_NAME = "/dev/gpiochip0"  # From your gpiodetect output
 
 # Open the GPIO chip
